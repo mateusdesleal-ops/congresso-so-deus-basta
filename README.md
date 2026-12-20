@@ -18,7 +18,7 @@ Site de inscrições do evento da **Fraternidade O Caminho**.
 2. Cole o conteúdo de `apps-script/Codigo.gs` e salve.
 3. Vá em **Implantar → Nova implantação → App da Web**, com *Executar como: Eu* e *Quem pode acessar: Qualquer pessoa*.
 4. Copie o link que termina em `/exec` e cole no `index.html`, na linha:
-   `const SCRIPT_URL = 'COLE_AQUI_O_LINK_DO_APPS_SCRIPT';`
+   `const SCRIPT_URL = '...';` (já configurado)
 5. Ative o GitHub Pages em **Settings → Pages → Branch: main / (root)**.
 
 Se você alterar o `Codigo.gs`, publique de novo em **Implantar → Gerenciar implantações → Editar → Nova versão**. Assim o link continua o mesmo.
